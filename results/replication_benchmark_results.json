@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "input": "ZL3b-n.txt",
+    "seed": 20261218,
+    "total_readable_tokens": 37950,
+    "runtime_sec": 16.71
+  },
+  "inventory": {
+    "whole_manuscript_all_loci": {
+      "pages": 227,
+      "folios": 103,
+      "lines": 5385,
+      "tokens": 37950,
+      "hands": {
+        "1": 1754,
+        "2": 1359,
+        "5": 145,
+        "3": 1188,
+        "4": 894,
+        "@": 45
+      }
+    },
+    "currier_b_prose": {
+      "pages": 83,
+      "folios": 41,
+      "lines": 2478,
+      "tokens": 22864,
+      "hands": {
+        "2": 1228,
+        "5": 94,
+        "4": 11,
+        "3": 1100,
+        "@": 45
+      }
+    },
+    "currier_a_prose": {
+      "pages": 114,
+      "folios": 54,
+      "lines": 1557,
+      "tokens": 10708,
+      "hands": {
+        "1": 1477,
+        "3": 80
+      }
+    },
+    "q13_balneo_hand2": {
+      "pages": 20,
+      "folios": 10,
+      "lines": 792,
+      "tokens": 6741,
+      "hands": {
+        "2": 792
+      }
+    },
+    "q20_stars_hand3": {
+      "pages": 23,
+      "folios": 12,
+      "lines": 1084,
+      "tokens": 10836,
+      "hands": {
+        "3": 1039,
+        "@": 45
+      }
+    },
+    "herbal_a": {
+      "pages": 95,
+      "folios": 47,
+      "lines": 1225,
+      "tokens": 7470,
+      "hands": {
+        "1": 1225
+      }
+    },
+    "herbal_b_f26_f66": {
+      "pages": 26,
+      "folios": 14,
+      "lines": 316,
+      "tokens": 2790,
+      "hands": {
+        "2": 254,
+        "5": 62
+      }
+    },
+    "herbal_b_f94_f95": {
+      "pages": 6,
+      "folios": 2,
+      "lines": 61,
+      "tokens": 515,
+      "hands": {
+        "3": 61
+      }
+    },
+    "astrological_f67_f70v1": {
+      "pages": 15,
+      "folios": 4,
+      "lines": 416,
+      "tokens": 1828,
+      "hands": {
+        "4": 416
+      }
+    },
+    "rosettes_fRos": {
+      "pages": 1,
+      "folios": 1,
+      "lines": 160,
+      "tokens": 524,
+      "hands": {
+        "4": 160
+      }
+    },
+    "rosettes_surrounding_f85_f86_prose": {
+      "pages": 6,
+      "folios": 2,
+      "lines": 182,
+      "tokens": 1651,
+      "hands": {
+        "2": 182
+      }
+    }
+  },
+  "law1_line_break_reset": {
+    "currier_b": {
+      "within_y_to_qo": {
+        "n_pairs": 20330,
+        "rate_pct": 31.73,
+        "base_pct": 18.41,
+        "lift": 1.723,
+        "p": 0.0
+      },
+      "wrap_y_to_qo": {
+        "n_pairs": 1941,
+        "rate_pct": 15.76,
+        "base_pct": 14.22,
+        "lift": 1.108,
+        "p": 0.1125
+      },
+      "within_lrn_to_ochsh": {
+        "n_pairs": 20330,
+        "rate_pct": 63.6,
+        "base_pct": 49.26,
+        "lift": 1.291,
+        "p": 0.0
+      },
+      "wrap_lrn_to_ochsh": {
+        "n_pairs": 1941,
+        "rate_pct": 20.1,
+        "base_pct": 19.78,
+        "lift": 1.016,
+        "p": 0.8053
+      }
+    },
+    "currier_a": {
+      "within_y_to_qo": {
+        "n_pairs": 9093,
+        "rate_pct": 15.28,
+        "base_pct": 9.5,
+        "lift": 1.608,
+        "p": 7.941e-34
+      },
+      "wrap_y_to_qo": {
+        "n_pairs": 1277,
+        "rate_pct": 14.52,
+        "base_pct": 14.96,
+        "lift": 0.971,
+        "p": 0.8032
+      },
+      "within_lrn_to_ochsh": {
+        "n_pairs": 9093,
+        "rate_pct": 53.92,
+        "base_pct": 47.09,
+        "lift": 1.145,
+        "p": 1.844e-44
+      },
+      "wrap_lrn_to_ochsh": {
+        "n_pairs": 1277,
+        "rate_pct": 33.07,
+        "base_pct": 32.58,
+        "lift": 1.015,
+        "p": 0.7609
+      }
+    }
+  },
+  "law2_suffix_channel_dominance": {
+    "currier_b_pooled": {
+      "n_lines": 2478,
+      "n_folios": 41,
+      "n_tokens": 22864,
+      "n_interior": 11888,
+      "within_cv_bits": 0.152,
+      "across_cv_bits": -0.0017,
+      "wrap_retention_pct": -1.15,
+      "mk1_cv_bits": 0.1773,
+      "suffix_cv_bits": 0.155,
+      "suffix_share_pct": 87.46,
+      "residue_bits": 0.0222,
+      "prefix_prev_share_pct": 26.59
+    },
+    "currier_a_pooled": {
+      "n_lines": 1557,
+      "n_folios": 54,
+      "n_tokens": 10708,
+      "n_interior": 4773,
+      "within_cv_bits": 0.0523,
+      "across_cv_bits": -0.002,
+      "wrap_retention_pct": -3.77,
+      "mk1_cv_bits": 0.0671,
+      "suffix_cv_bits": 0.0524,
+      "suffix_share_pct": 78.08,
+      "residue_bits": 0.0147,
+      "prefix_prev_share_pct": 31.66
+    },
+    "q13_balneo_hand2": {
+      "n_lines": 792,
+      "n_folios": 10,
+      "n_tokens": 6741,
+      "n_interior": 3670,
+      "within_cv_bits": 0.205,
+      "across_cv_bits": -0.0023,
+      "wrap_retention_pct": -1.13,
+      "mk1_cv_bits": 0.2112,
+      "suffix_cv_bits": 0.198,
+      "suffix_share_pct": 93.73,
+      "residue_bits": 0.0132,
+      "prefix_prev_share_pct": 19.64
+    },
+    "q20_stars_hand3": {
+      "n_lines": 1084,
+      "n_folios": 12,
+      "n_tokens": 10836,
+      "n_interior": 5384,
+      "within_cv_bits": 0.1377,
+      "across_cv_bits": -0.001,
+      "wrap_retention_pct": -0.72,
+      "mk1_cv_bits": 0.1476,
+      "suffix_cv_bits": 0.1392,
+      "suffix_share_pct": 94.32,
+      "residue_bits": 0.0084,
+      "prefix_prev_share_pct": 28.73
+    },
+    "herbal_a": {
+      "n_lines": 1225,
+      "n_folios": 47,
+      "n_tokens": 7470,
+      "n_interior": 2929,
+      "within_cv_bits": 0.0524,
+      "across_cv_bits": -0.001,
+      "wrap_retention_pct": -1.95,
+      "mk1_cv_bits": 0.0538,
+      "suffix_cv_bits": 0.0424,
+      "suffix_share_pct": 78.72,
+      "residue_bits": 0.0114,
+      "prefix_prev_share_pct": 43.26
+    },
+    "herbal_b_f26_f66": {
+      "n_lines": 316,
+      "n_folios": 14,
+      "n_tokens": 2790,
+      "n_interior": 1486,
+      "within_cv_bits": 0.0834,
+      "across_cv_bits": -0.0018,
+      "wrap_retention_pct": -2.13,
+      "mk1_cv_bits": 0.0798,
+      "suffix_cv_bits": 0.0721,
+      "suffix_share_pct": 90.34,
+      "residue_bits": 0.0077,
+      "prefix_prev_share_pct": -1.02
+    },
+    "herbal_b_pooled": {
+      "n_lines": 377,
+      "n_folios": 16,
+      "n_tokens": 3305,
+      "n_interior": 1741,
+      "within_cv_bits": 0.0876,
+      "across_cv_bits": -0.0147,
+      "wrap_retention_pct": -16.78,
+      "mk1_cv_bits": 0.0994,
+      "suffix_cv_bits": 0.0865,
+      "suffix_share_pct": 87.02,
+      "residue_bits": 0.0129,
+      "prefix_prev_share_pct": 3.88
+    }
+  },
+  "law3_right_margin_m_and_width": {
+    "currier_b": {
+      "pos1_m": 442,
+      "pos1_n": 2463,
+      "pos1_m_pct": 17.95,
+      "interior_m": 102,
+      "interior_n": 20386,
+      "interior_m_pct": 0.5,
+      "fisher_p": 0.0,
+      "width_rho": 0.308,
+      "width_rho_p": 1.268e-43,
+      "width_n_lines": 1832
+    },
+    "currier_a": {
+      "pos1_m": 171,
+      "pos1_n": 1549,
+      "pos1_m_pct": 11.04,
+      "interior_m": 146,
+      "interior_n": 9151,
+      "interior_m_pct": 1.6,
+      "fisher_p": 3.836e-63,
+      "width_rho": 0.2893,
+      "width_rho_p": 6.438e-22,
+      "width_n_lines": 1016
+    },
+    "q13_balneo": {
+      "pos1_m": 59,
+      "pos1_n": 779,
+      "pos1_m_pct": 7.57,
+      "interior_m": 1,
+      "interior_n": 5949,
+      "interior_m_pct": 0.02,
+      "fisher_p": 4.139e-55,
+      "width_rho": 0.2229,
+      "width_rho_p": 9.571e-09,
+      "width_n_lines": 632
+    },
+    "q20_stars": {
+      "pos1_m": 249,
+      "pos1_n": 1083,
+      "pos1_m_pct": 22.99,
+      "interior_m": 55,
+      "interior_n": 9752,
+      "interior_m_pct": 0.56,
+      "fisher_p": 9.52e-203,
+      "width_rho": 0.4143,
+      "width_rho_p": 8.195e-36,
+      "width_n_lines": 755
+    },
+    "herbal_b_f26_f66": {
+      "pos1_m": 68,
+      "pos1_n": 316,
+      "pos1_m_pct": 21.52,
+      "interior_m": 31,
+      "interior_n": 2474,
+      "interior_m_pct": 1.25,
+      "fisher_p": 1.099e-43,
+      "width_rho": 0.1797,
+      "width_rho_p": 0.005505,
+      "width_n_lines": 233
+    },
+    "herbal_b_f94_f95": {
+      "pos1_m": 12,
+      "pos1_n": 61,
+      "pos1_m_pct": 19.67,
+      "interior_m": 0,
+      "interior_n": 454,
+      "interior_m_pct": 0.0,
+      "fisher_p": 2.728e-12,
+      "width_rho": 0.4548,
+      "width_rho_p": 0.0009345,
+      "width_n_lines": 44
+    },
+    "astro_spokes": {
+      "pos1_m": 9,
+      "pos1_n": 96,
+      "pos1_m_pct": 9.38,
+      "interior_m": 0,
+      "interior_n": 204,
+      "interior_m_pct": 0.0,
+      "fisher_p": 2.698e-05
+    },
+    "astro_prose": {
+      "pos1_m": 16,
+      "pos1_n": 84,
+      "pos1_m_pct": 19.05,
+      "interior_m": 7,
+      "interior_n": 410,
+      "interior_m_pct": 1.71,
+      "fisher_p": 1.212e-08
+    },
+    "rosettes_surrounding_prose": {
+      "pos1_m": 52,
+      "pos1_n": 181,
+      "pos1_m_pct": 28.73,
+      "interior_m": 14,
+      "interior_n": 1469,
+      "interior_m_pct": 0.95,
+      "fisher_p": 1.961e-40
+    }
+  },
+  "law4_optional_spaces": {
+    "top50_fused_count": 27,
+    "top50_fused_pct": 54.0,
+    "control_fused_mean": 9.9,
+    "control_fused_pct": 19.8,
+    "perm_p": 0.002,
+    "tier3_pair_types": 272,
+    "residue_before_bits": 0.0222,
+    "residue_after_tier3_bits": 0.0135,
+    "residue_reduction_pct": 39.2,
+    "suffix_share_after_tier3_pct": 90.9
+  },
+  "law5_hand_cadence_and_bottleneck": {
+    "q13_balneo_hand2": {
+      "n_lines": 633,
+      "lag1_minus_shuf": -0.0227,
+      "lag1_groupA_qo_ch_sh": -0.0251,
+      "lag1_groupB_ol_d_y_ot_other": 0.0021,
+      "lag1_ch": -0.0105,
+      "lag1_sh": -0.0072,
+      "lag1_qo": -0.0074,
+      "lag2_minus_shuf": 0.0215,
+      "lag2_groupA_qo_ch_sh": 0.0205,
+      "lag2_groupB_ol_d_y_ot_other": 0.0009
+    },
+    "q20_stars_hand3": {
+      "n_lines": 756,
+      "lag1_minus_shuf": 0.0002,
+      "lag1_groupA_qo_ch_sh": -0.0065,
+      "lag1_groupB_ol_d_y_ot_other": 0.0091,
+      "lag1_ch": -0.0076,
+      "lag1_sh": -0.0028,
+      "lag1_qo": 0.0039,
+      "lag2_minus_shuf": 0.0143,
+      "lag2_groupA_qo_ch_sh": 0.0129,
+      "lag2_groupB_ol_d_y_ot_other": -0.0004
+    },
+    "q20_bare_prefix_bottleneck": {
+      "n_interior": 5384,
+      "n_classes_11": 11,
+      "n_classes_20": 20,
+      "keep_other_chars": [
+        "a",
+        "c",
+        "f",
+        "k",
+        "l",
+        "p",
+        "q",
+        "r",
+        "t"
+      ],
+      "cv_gain_11class_bits": 0.1392,
+      "cv_gain_20class_bits": 0.2153,
+      "gain_lift_bits": 0.0761
+    }
+  },
+  "law6_single_seed_models": {
+    "model4_hybrid_currier_b": {
+      "n_tokens": 22864,
+      "n_types": 3790,
+      "hapax_pct": 42.3,
+      "H0_bits": 9.84,
+      "within_cv_bits": 0.1237,
+      "across_cv_bits": -0.001,
+      "suffix_share_pct": 100.29,
+      "residue_bits": -0.0004,
+      "ed1_pct": 3.34,
+      "ed1_ratio": 1.82,
+      "pos1_m_pct": 21.32,
+      "width_rho": 0.0151,
+      "tvd_pos1": 0.1964
+    },
+    "model6c_q13_balneo": {
+      "within_cv_bits": 0.252,
+      "across_cv_bits": -0.0017,
+      "mk1_cv_bits": 0.2775,
+      "suffix_share_pct": 94.26,
+      "residue_bits": 0.0159,
+      "prefix_prev_share_pct": 18.48,
+      "tvd_pos1": 0.2554,
+      "width_rho": 0.2126,
+      "lag1_minus_shuf": -0.03,
+      "lag2_minus_shuf": 0.023
+    },
+    "model6f1_q20_stars": {
+      "within_cv_bits": 0.1539,
+      "across_cv_bits": -0.0051,
+      "mk1_cv_bits": 0.1611,
+      "suffix_share_pct": 91.5,
+      "residue_bits": 0.0137,
+      "prefix_prev_share_pct": 19.03,
+      "tvd_pos1": 0.1342,
+      "width_rho": 0.3229,
+      "lag1_minus_shuf": 0.004,
+      "lag2_minus_shuf": -0.0015
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Transcription (download separately; not redistributed)
+ZL3b-n.txt
+ZL*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
